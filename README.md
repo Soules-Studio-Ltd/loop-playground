@@ -7,5 +7,3 @@ The project is a tiny Kotlin calculator. Run its tests with:
 ```sh
 ./gradlew test
 ```
-
-CI runs the same command on every push.
