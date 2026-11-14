@@ -17,6 +17,11 @@ class CalcTest {
     }
 
     @Test
+    fun multiplies() {
+        assertEquals(12, multiply(3, 4))
+    }
+
+    @Test
     fun divides() {
         assertEquals(3, divide(7, 2))
     }
