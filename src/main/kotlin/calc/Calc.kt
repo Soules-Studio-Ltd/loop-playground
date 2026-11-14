@@ -18,4 +18,7 @@ fun divide(
 fun modulo(
     a: Int,
     b: Int,
-): Int = a % b
+): Int {
+    if (b == 0) throw ArithmeticException("Cannot compute modulo by zero")
+    return a % b
+}
