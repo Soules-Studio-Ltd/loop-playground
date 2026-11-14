@@ -15,6 +15,11 @@ fun divide(
     b: Int,
 ): Int = if (b == 0) 0 else a / b
 
+fun multiply(
+    a: Int,
+    b: Int,
+): Int = a * b
+
 fun modulo(
     a: Int,
     b: Int,
