@@ -19,3 +19,11 @@ fun multiply(
     a: Int,
     b: Int,
 ): Int = a * b
+
+fun modulo(
+    a: Int,
+    b: Int,
+): Int {
+    if (b == 0) throw ArithmeticException("Cannot compute modulo by zero")
+    return a % b
+}
