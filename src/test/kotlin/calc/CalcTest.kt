@@ -21,6 +21,11 @@ class CalcTest {
         assertEquals(3, divide(7, 2))
     }
 
+    @Test
+    fun modulos() {
+        assertEquals(1, modulo(7, 3))
+    }
+
     @Disabled("Fails: divide returns 0 for a zero divisor. See the issue about dividing by zero.")
     @Test
     fun `divides by zero`() {
