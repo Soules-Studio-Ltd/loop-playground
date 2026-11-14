@@ -21,6 +21,22 @@ class CalcTest {
         assertEquals(3, divide(7, 2))
     }
 
+    @Test
+    fun modulos() {
+        assertEquals(1, modulo(7, 3))
+    }
+
+    @Test
+    fun `modulo of a negative number follows Kotlin's remainder`() {
+        assertEquals(-1, modulo(-7, 3))
+    }
+
+    @Test
+    fun `modulo by zero throws`() {
+        val error = assertFailsWith<ArithmeticException> { modulo(7, 0) }
+        assertEquals("Cannot compute modulo by zero", error.message)
+    }
+
     @Disabled("Fails: divide returns 0 for a zero divisor. See the issue about dividing by zero.")
     @Test
     fun `divides by zero`() {
