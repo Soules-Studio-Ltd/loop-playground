@@ -1,1 +1,2 @@
 ancestry probe one
+ancestry probe two
