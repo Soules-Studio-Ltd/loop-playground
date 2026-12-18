@@ -58,6 +58,12 @@ class CalcTest {
         assertEquals("Cannot compute power with a negative exponent", error.message)
     }
 
+    @Test
+    fun `power of zero with negative exponent throws`() {
+        val error = assertFailsWith<ArithmeticException> { power(0, -1) }
+        assertEquals("Cannot compute power with a negative exponent", error.message)
+    }
+
     @Disabled("Fails: divide returns 0 for a zero divisor. See the issue about dividing by zero.")
     @Test
     fun `divides by zero`() {

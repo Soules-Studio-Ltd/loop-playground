@@ -1,0 +1,144 @@
+2026-12-18T01:02:45.149+0000 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonMain] Assuming the daemon was started with following jvm opts: [-XX:MaxMetaspaceSize=384m, -XX:+HeapDumpOnOutOfMemoryError, -Xms256m, -Xmx512m, -Dfile.encoding=UTF-8, -Duser.country=SN, -Duser.language=en, -Duser.variant]
+2026-12-18T01:02:45.232+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddressFactory] Environment variable GRADLE_DAEMON_BIND_ADDRESS detected. Using bind address ::1.
+2026-12-18T01:02:45.272+0000 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=501233dc-8dc6-4d23-8e75-9495fbef99bf,javaHome=/Library/Java/JavaVirtualMachines/amazon-corretto-21.jdk/Contents/Home,javaVersion=21,javaVendor=Amazon.com Inc.,daemonRegistryDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29/.scratch/gradle-daemon,pid=33959,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=SN,-Duser.language=en,-Duser.variant]
+2026-12-18T01:02:45.277+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]].
+2026-12-18T01:02:45.286+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Fri Dec 18 01:02:45 GMT 2026, with address: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]]
+2026-12-18T01:02:45.286+0000 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]]
+2026-12-18T01:02:45.286+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=501233dc-8dc6-4d23-8e75-9495fbef99bf,javaHome=/Library/Java/JavaVirtualMachines/amazon-corretto-21.jdk/Contents/Home,javaVersion=21,javaVendor=Amazon.com Inc.,daemonRegistryDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29/.scratch/gradle-daemon,pid=33959,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=SN,-Duser.language=en,-Duser.variant]
+2026-12-18T01:02:45.287+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]], context: DefaultDaemonContext[uid=501233dc-8dc6-4d23-8e75-9495fbef99bf,javaHome=/Library/Java/JavaVirtualMachines/amazon-corretto-21.jdk/Contents/Home,javaVersion=21,javaVendor=Amazon.com Inc.,daemonRegistryDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29/.scratch/gradle-daemon,pid=33959,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=SN,-Duser.language=en,-Duser.variant]
+2026-12-18T01:02:45.291+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-12-18T01:02:45.294+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-12-18T01:02:45.294+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-12-18T01:02:45.296+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-12-18T01:02:45.296+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-12-18T01:02:45.298+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-12-18T01:02:45.299+0000 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+2026-12-18T01:02:45.299+0000 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+2026-12-18T01:02:45.303+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+2026-12-18T01:02:45.304+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+2026-12-18T01:02:45.304+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-12-18T01:02:45.310+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /[0:0:0:0:0:0:0:1]:61392 to /[0:0:0:0:0:0:0:1]:61391.
+2026-12-18T01:02:45.325+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 32: received class org.gradle.launcher.daemon.protocol.Build
+2026-12-18T01:02:45.325+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 32: Received non-IO message from client: Build{id=658118b2-d1ec-4c70-8cad-f0bb5f13155a, currentDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29}
+2026-12-18T01:02:45.325+0000 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=658118b2-d1ec-4c70-8cad-f0bb5f13155a, currentDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29}.
+2026-12-18T01:02:45.325+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=658118b2-d1ec-4c70-8cad-f0bb5f13155a, currentDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29} with connection: socket connection from /0:0:0:0:0:0:0:1:61391 to /0:0:0:0:0:0:0:1:61392.
+2026-12-18T01:02:45.327+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=658118b2-d1ec-4c70-8cad-f0bb5f13155a, currentDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29}, connection = DefaultDaemonConnection: socket connection from /0:0:0:0:0:0:0:1:61391 to /0:0:0:0:0:0:0:1:61392] after 8.666666666666666E-4 minutes of idle
+2026-12-18T01:02:45.327+0000 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]]
+2026-12-18T01:02:45.327+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]]
+2026-12-18T01:02:45.327+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-12-18T01:02:45.328+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-12-18T01:02:45.329+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-12-18T01:02:45.329+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-12-18T01:02:45.329+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-12-18T01:02:45.329+0000 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=658118b2-d1ec-4c70-8cad-f0bb5f13155a, currentDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29}. Dispatching build started information...
+2026-12-18T01:02:45.329+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 34: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@5f2c9330
+2026-12-18T01:02:45.331+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2026-12-18T01:02:45.331+0000 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 33959). The daemon log file: /Users/soulesidibe/loop-playground-workspaces/loop-playground-29/.scratch/gradle-daemon/9.7.0/daemon-33959.out.log
+2026-12-18T01:02:45.332+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ApplyClientEnvironmentVariables] Configuring env variables: [PATH, NO_PROXY, GRADLE_OPTS, https_proxy, LOOP_BROKER_TOKEN, CLAUDE_CONFIG_DIR, LOOP_ATTEMPT_ID, CLAUDE_SECURESTORAGE_CONFIG_DIR, COREPACK_ENABLE_AUTO_PIN, CLAUDE_CODE_ENTRYPOINT, CLAUDECODE, LOOP_WORKSPACE_KEY, LOGNAME, GRADLE_DAEMON_BIND_ADDRESS, PWD, LOOP_WORKFLOW, LOOP_HOME, LOOP_SESSION_ID, SHELL, CLAUDE_CODE_CHILD_NOTES_DIR, CLAUDE_EFFORT, NoDefaultCurrentDirectoryInExePath, AI_AGENT, LOOP_TURN_ID, TMPDIR, LOOP_LAUNCHER, CLAUDE_CODE_TMPDIR, GIT_CONFIG_GLOBAL, __CF_USER_TEXT_ENCODING, SHLVL, LOOP_BROKER_SOCKET, LOOP_NETWORK_PROXY, GIT_EDITOR, CLANG_MODULE_CACHE_PATH, TERM, HTTP_PROXY, LOOP_ISSUE_IDENTIFIER, LANG, LOOP_RUN_ID, GRADLE_USER_HOME, CLAUDE_CODE_SESSION_ID, HTTPS_PROXY, LOOP_TRACKER_ID, CLAUDE_CODE_SESSION_ATTENDED, CLAUDE_CODE_CHILD_SESSION, CLAUDE_CODE_EXECPATH, no_proxy, http_proxy, CLAUDE_PID, USER, LOOP_TOOL_CONFIG, CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC, LOOP_ISSUE_ID, LOOP_KIND, LOOP_PROJECT_ID, HOME, CLAUDE_CODE_DISABLE_AUTO_MEMORY]
+2026-12-18T01:02:45.334+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon] Requesting daemon stop after processing Build{id=658118b2-d1ec-4c70-8cad-f0bb5f13155a, currentDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29}
+2026-12-18T01:02:45.334+0000 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build 
+2026-12-18T01:02:45.335+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Stop as soon as idle requested. The daemon is busy
+2026-12-18T01:02:45.335+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-12-18T01:02:45.336+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2026-12-18T01:02:45.337+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=501233dc-8dc6-4d23-8e75-9495fbef99bf,javaHome=/Library/Java/JavaVirtualMachines/amazon-corretto-21.jdk/Contents/Home,javaVersion=21,javaVendor=Amazon.com Inc.,daemonRegistryDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29/.scratch/gradle-daemon,pid=33959,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=SN,-Duser.language=en,-Duser.variant]
+
+BUILD SUCCESSFUL in 8s
+4 actionable tasks: 2 executed, 2 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.7.0/userguide/configuration_cache_enabling.html
+2026-12-18T01:02:52.355+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2026-12-18T01:02:52.362+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-12-18T01:02:52.363+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=658118b2-d1ec-4c70-8cad-f0bb5f13155a, currentDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29}, connection = DefaultDaemonConnection: socket connection from /0:0:0:0:0:0:0:1:61391 to /0:0:0:0:0:0:0:1:61392]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@1eed5065 with state StopRequested
+2026-12-18T01:02:52.363+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=658118b2-d1ec-4c70-8cad-f0bb5f13155a, currentDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29}, connection = DefaultDaemonConnection: socket connection from /0:0:0:0:0:0:0:1:61391 to /0:0:0:0:0:0:0:1:61392]
+2026-12-18T01:02:52.363+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-12-18T01:02:52.363+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Marking daemon stopped due to command completed and stop requested. The daemon is not running a build
+2026-12-18T01:02:52.363+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon has stopped.
+2026-12-18T01:02:52.363+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@18d2a287]
+2026-12-18T01:02:52.364+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 31: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@18d2a287]
+2026-12-18T01:02:52.364+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2026-12-18T01:02:52.364+0000 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2026-12-18T01:02:52.364+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]]
+2026-12-18T01:02:52.364+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]]
+2026-12-18T01:02:52.364+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.CleanUpVirtualFileSystemAfterBuild] Cleaning virtual file system after build finished
+2026-12-18T01:02:52.365+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=658118b2-d1ec-4c70-8cad-f0bb5f13155a, currentDir=/Users/soulesidibe/loop-playground-workspaces/loop-playground-29}
+2026-12-18T01:02:52.365+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 32: received class org.gradle.launcher.daemon.protocol.CloseInput
+2026-12-18T01:02:52.365+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 32: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@1b35bd1c
+2026-12-18T01:02:52.365+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-12-18T01:02:52.365+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 32: received class org.gradle.launcher.daemon.protocol.Finished
+2026-12-18T01:02:52.365+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-12-18T01:02:52.365+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 32: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@4a593713
+2026-12-18T01:02:52.366+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@4a593713
+2026-12-18T01:02:52.366+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 31: stopping connection
+2026-12-18T01:02:52.366+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-12-18T01:02:52.366+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+2026-12-18T01:02:52.366+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2026-12-18T01:02:52.367+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 32: received null
+2026-12-18T01:02:52.367+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 32: Received end-of-input from client.
+2026-12-18T01:02:52.367+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 31: stopping connection
+2026-12-18T01:02:52.371+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] jars (/Users/soulesidibe/.gradle-loop/caches/jars-9) has last been fully cleaned up 1 hours ago
+2026-12-18T01:02:52.372+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for jars (/Users/soulesidibe/.gradle-loop/caches/jars-9) as it is not yet due
+2026-12-18T01:02:52.372+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCoordinator] Cache jars (/Users/soulesidibe/.gradle-loop/caches/jars-9) was closed 0 times.
+2026-12-18T01:02:52.372+0000 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file content cache (/Users/soulesidibe/.gradle-loop/caches/9.7.0/fileContent)
+2026-12-18T01:02:52.372+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file content cache (/Users/soulesidibe/.gradle-loop/caches/9.7.0/fileContent).
+2026-12-18T01:02:52.372+0000 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Closing VFS, dropping state
+2026-12-18T01:02:52.373+0000 [DEBUG] [org.gradle.internal.watch.registry.impl.DefaultFileWatcherRegistry] Finished listening to file system change events
+2026-12-18T01:02:52.373+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCoordinator] Cache Generated Gradle JARs cache (/Users/soulesidibe/.gradle-loop/caches/9.7.0/generated-gradle-jars) was closed 0 times.
+2026-12-18T01:02:52.373+0000 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for artifact cache (/Users/soulesidibe/.gradle-loop/caches/modules-2)
+2026-12-18T01:02:52.373+0000 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-artifact.bin (/Users/soulesidibe/.gradle-loop/caches/modules-2/metadata-2.107/module-artifact.bin)
+2026-12-18T01:02:52.374+0000 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-metadata.bin (/Users/soulesidibe/.gradle-loop/caches/modules-2/metadata-2.107/module-metadata.bin)
+2026-12-18T01:02:52.374+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on artifact cache (/Users/soulesidibe/.gradle-loop/caches/modules-2).
+2026-12-18T01:02:52.375+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] artifact cache (/Users/soulesidibe/.gradle-loop/caches/modules-2) has last been fully cleaned up 1 hours ago
+2026-12-18T01:02:52.375+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for artifact cache (/Users/soulesidibe/.gradle-loop/caches/modules-2) as it is not yet due
+2026-12-18T01:02:52.375+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] groovy-dsl has last been fully cleaned up 22 hours ago
+2026-12-18T01:02:52.375+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for groovy-dsl as it is not yet due
+2026-12-18T01:02:52.375+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Artifact transforms cache has last been fully cleaned up 1 hours ago
+2026-12-18T01:02:52.376+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for Artifact transforms cache as it is not yet due
+2026-12-18T01:02:52.376+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] kotlin-dsl/accessors has last been fully cleaned up 1 hours ago
+2026-12-18T01:02:52.376+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for kotlin-dsl/accessors as it is not yet due
+2026-12-18T01:02:52.376+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] kotlin-dsl/scripts has last been fully cleaned up 1 hours ago
+2026-12-18T01:02:52.376+0000 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for kotlin-dsl/scripts as it is not yet due
+2026-12-18T01:02:52.376+0000 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for journal cache (/Users/soulesidibe/.gradle-loop/caches/journal-1)
+2026-12-18T01:02:52.376+0000 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache file-access.bin (/Users/soulesidibe/.gradle-loop/caches/journal-1/file-access.bin)
+2026-12-18T01:02:52.376+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on journal cache (/Users/soulesidibe/.gradle-loop/caches/journal-1).
+2026-12-18T01:02:52.377+0000 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file hash cache (/Users/soulesidibe/.gradle-loop/caches/9.7.0/fileHashes)
+2026-12-18T01:02:52.377+0000 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache kotlinDslCompileAvoidanceClasspathHashCache.bin (/Users/soulesidibe/.gradle-loop/caches/9.7.0/fileHashes/kotlinDslCompileAvoidanceClasspathHashCache.bin)
+2026-12-18T01:02:52.377+0000 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache fileHashes.bin (/Users/soulesidibe/.gradle-loop/caches/9.7.0/fileHashes/fileHashes.bin)
+2026-12-18T01:02:52.377+0000 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache resourceHashesCache.bin (/Users/soulesidibe/.gradle-loop/caches/9.7.0/fileHashes/resourceHashesCache.bin)
+2026-12-18T01:02:52.377+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file hash cache (/Users/soulesidibe/.gradle-loop/caches/9.7.0/fileHashes).
+2026-12-18T01:02:52.378+0000 [DEBUG] [org.gradle.internal.operations.DefaultBuildOperationRunner] Build operation 'Deleting unused version-specific caches in /Users/soulesidibe/.gradle-loop/caches' started
+2026-12-18T01:02:52.378+0000 [DEBUG] [org.gradle.internal.operations.DefaultBuildOperationRunner] Completing Build operation 'Deleting unused version-specific caches in /Users/soulesidibe/.gradle-loop/caches'
+2026-12-18T01:02:52.378+0000 [DEBUG] [org.gradle.internal.operations.DefaultBuildOperationRunner] Build operation 'Deleting unused version-specific caches in /Users/soulesidibe/.gradle-loop/caches' completed
+2026-12-18T01:02:52.378+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2026-12-18T01:02:52.378+0000 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2026-12-18T01:02:52.378+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]]
+2026-12-18T01:02:52.378+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]]
+2026-12-18T01:02:52.379+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-12-18T01:02:52.379+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-12-18T01:02:52.379+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-12-18T01:02:52.379+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+2026-12-18T01:02:52.380+0000 [DEBUG] [org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler] File lock listener thread completed.
+2026-12-18T01:02:52.380+0000 [DEBUG] [java.lang.Runtime] Runtime.exit() called with status: 0
+java.lang.Throwable: Runtime.exit(0)
+	at java.base/java.lang.Shutdown.logRuntimeExit(Shutdown.java:179)
+	at java.base/java.lang.Shutdown.exit(Shutdown.java:160)
+	at java.base/java.lang.Runtime.exit(Runtime.java:188)
+	at java.base/java.lang.System.exit(System.java:1920)
+	at org.gradle.launcher.bootstrap.ProcessCompleter.complete(ProcessCompleter.java:21)
+	at org.gradle.launcher.bootstrap.EntryPoint.run(EntryPoint.java:62)
+	at org.gradle.launcher.daemon.bootstrap.GradleDaemon.main(GradleDaemon.java:21)
+2026-12-18T01:02:52.381+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [a5c02696-b84d-43e4-bc47-71461da52f87 port:61391, addresses:[/0:0:0:0:0:0:0:1]]
+Daemon vm is shutting down... The daemon has exited normally or was terminated in response to a user interrupt.
+2026-12-18T01:02:52.381+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] VM shutdown hook was unable to remove the daemon address from the registry. It will be cleaned up later.
+java.lang.IllegalStateException: Cannot start managing file contention because this handler has been closed.
+	at org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler.assertNotStopped(DefaultFileLockContentionHandler.java:267)
+	at org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler.reservePort(DefaultFileLockContentionHandler.java:312)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:127)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:109)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:104)
+	at org.gradle.cache.internal.OnDemandFileAccess.updateFile(OnDemandFileAccess.java:51)
+	at org.gradle.cache.internal.FileBackedObjectHolder.update(FileBackedObjectHolder.java:77)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingObjectHolderDecorator.lambda$update$0(FileIntegrityViolationSuppressingObjectHolderDecorator.java:48)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingObjectHolderDecorator.doUpdate(FileIntegrityViolationSuppressingObjectHolderDecorator.java:58)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingObjectHolderDecorator.update(FileIntegrityViolationSuppressingObjectHolderDecorator.java:48)
+	at org.gradle.launcher.daemon.registry.PersistentDaemonRegistry.remove(PersistentDaemonRegistry.java:133)
+	at org.gradle.launcher.daemon.server.Daemon$1.run(Daemon.java:133)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
