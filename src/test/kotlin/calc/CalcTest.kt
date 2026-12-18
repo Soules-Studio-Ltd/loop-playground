@@ -43,6 +43,21 @@ class CalcTest {
     }
 
     @Test
+    fun `absolute of a negative number is positive`() {
+        assertEquals(7, absolute(-7))
+    }
+
+    @Test
+    fun `absolute of a positive number is unchanged`() {
+        assertEquals(7, absolute(7))
+    }
+
+    @Test
+    fun `absolute of zero is zero`() {
+        assertEquals(0, absolute(0))
+    }
+
+    @Test
     fun `negates a positive number`() {
         assertEquals(-5, negate(5))
     }
