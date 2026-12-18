@@ -42,6 +42,22 @@ class CalcTest {
         assertEquals("Cannot compute modulo by zero", error.message)
     }
 
+    @Test
+    fun powers() {
+        assertEquals(1024, power(2, 10))
+    }
+
+    @Test
+    fun `power with zero exponent is one`() {
+        assertEquals(1, power(5, 0))
+    }
+
+    @Test
+    fun `power with negative exponent throws`() {
+        val error = assertFailsWith<ArithmeticException> { power(2, -1) }
+        assertEquals("Cannot compute power with a negative exponent", error.message)
+    }
+
     @Disabled("Fails: divide returns 0 for a zero divisor. See the issue about dividing by zero.")
     @Test
     fun `divides by zero`() {
