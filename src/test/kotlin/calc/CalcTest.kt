@@ -64,6 +64,21 @@ class CalcTest {
         assertEquals("Cannot compute power with a negative exponent", error.message)
     }
 
+    @Test
+    fun `negates a positive number`() {
+        assertEquals(-5, negate(5))
+    }
+
+    @Test
+    fun `negates a negative number`() {
+        assertEquals(3, negate(-3))
+    }
+
+    @Test
+    fun `negates zero`() {
+        assertEquals(0, negate(0))
+    }
+
     @Disabled("Fails: divide returns 0 for a zero divisor. See the issue about dividing by zero.")
     @Test
     fun `divides by zero`() {

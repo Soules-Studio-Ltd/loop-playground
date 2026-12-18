@@ -37,3 +37,5 @@ fun power(
     repeat(exponent) { result *= base }
     return result
 }
+
+fun negate(a: Int): Int = -a
