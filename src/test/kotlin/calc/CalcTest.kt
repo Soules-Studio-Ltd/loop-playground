@@ -43,6 +43,28 @@ class CalcTest {
     }
 
     @Test
+    fun powers() {
+        assertEquals(1024, power(2, 10))
+    }
+
+    @Test
+    fun `power with zero exponent is one`() {
+        assertEquals(1, power(5, 0))
+    }
+
+    @Test
+    fun `power with negative exponent throws`() {
+        val error = assertFailsWith<ArithmeticException> { power(2, -1) }
+        assertEquals("Cannot compute power with a negative exponent", error.message)
+    }
+
+    @Test
+    fun `power of zero with negative exponent throws`() {
+        val error = assertFailsWith<ArithmeticException> { power(0, -1) }
+        assertEquals("Cannot compute power with a negative exponent", error.message)
+    }
+
+    @Test
     fun `absolute of a negative number is positive`() {
         assertEquals(7, absolute(-7))
     }
