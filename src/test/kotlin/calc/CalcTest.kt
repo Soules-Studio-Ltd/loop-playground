@@ -42,6 +42,21 @@ class CalcTest {
         assertEquals("Cannot compute modulo by zero", error.message)
     }
 
+    @Test
+    fun `absolute of a negative number is positive`() {
+        assertEquals(7, absolute(-7))
+    }
+
+    @Test
+    fun `absolute of a positive number is unchanged`() {
+        assertEquals(7, absolute(7))
+    }
+
+    @Test
+    fun `absolute of zero is zero`() {
+        assertEquals(0, absolute(0))
+    }
+
     @Disabled("Fails: divide returns 0 for a zero divisor. See the issue about dividing by zero.")
     @Test
     fun `divides by zero`() {

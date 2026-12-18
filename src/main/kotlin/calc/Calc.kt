@@ -27,3 +27,5 @@ fun modulo(
     if (b == 0) throw ArithmeticException("Cannot compute modulo by zero")
     return a % b
 }
+
+fun absolute(a: Int): Int = if (a < 0) -a else a
