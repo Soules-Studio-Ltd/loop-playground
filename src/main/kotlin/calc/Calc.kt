@@ -38,4 +38,6 @@ fun power(
     return result
 }
 
+fun absolute(a: Int): Int = if (a < 0) -a else a
+
 fun negate(a: Int): Int = -a
